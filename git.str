@@ -1,0 +1,6 @@
+job-portal/
+├── client/                 # React frontend
+├── server/                 # Node.js backend
+├── .gitignore
+├── README.md
+└── LICENSE
